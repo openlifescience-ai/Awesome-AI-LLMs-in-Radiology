@@ -167,6 +167,10 @@
 
 ### Evaluation Metrics and Benchmarking for AI in Radiology
 
+#### 2026
+
+- [RadAIBench: Independent Multi-Modality Radiology AI Benchmark](https://radaibench.org/) - Mark Bekhit (FRANZCR) — Public aggregate results & methodology evaluating frontier and open medical AI models across X-ray, CT, MRI, and radiology dictation on public de-identified datasets, pairing checklist discrimination with full-report clinical error audits ([Aggregate Results](https://github.com/markbekhit/radaibench-results) | [Hugging Face Dataset](https://huggingface.co/datasets/markbekhit/radaibench-results))
+
 #### 2024
 
 - [FineRadScore: A Radiology Report Line-by-Line Evaluation Technique Generating Corrections with Severity Scores](https://arxiv.org/abs/2405.20613) - Alyssa Huang, Oishi Banerjee, Kay Wu, Eduardo Pontes Reis, Pranav Rajpurkar
